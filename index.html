@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevCalc & StringOps</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+        integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <div class="container">
+        <!-- Scientific Calculator Section -->
+        <div class="card calculator">
+            <h2><i class="fas fa-calculator"></i> Calculator</h2>
+            <input type="text" id="calc-display" readonly placeholder="0">
+            <div class="calc-grid">
+                <button class="btn-red" onclick="clearDisplay()">AC</button>
+                <button class="btn-orange" onclick="deleteChar()"><i class="fas fa-backspace"></i></button>
+                <button class="btn-blue" onclick="appendChar('(')">(</button>
+                <button class="btn-blue" onclick="appendChar(')')">)</button>
+
+                <button class="btn-blue" onclick="appendChar('7')">7</button>
+                <button class="btn-blue" onclick="appendChar('8')">8</button>
+                <button class="btn-blue" onclick="appendChar('9')">9</button>
+                <button class="btn-blue" onclick="appendChar('/')">÷</button>
+
+                <button class="btn-blue" onclick="appendChar('4')">4</button>
+                <button class="btn-blue" onclick="appendChar('5')">5</button>
+                <button class="btn-blue" onclick="appendChar('6')">6</button>
+                <button class="btn-blue" onclick="appendChar('*')">×</button>
+
+                <button class="btn-blue" onclick="appendChar('1')">1</button>
+                <button class="btn-blue" onclick="appendChar('2')">2</button>
+                <button class="btn-blue" onclick="appendChar('3')">3</button>
+                <button class="btn-blue" onclick="appendChar('-')">-</button>
+
+                <button class="btn-blue" onclick="appendChar('0')">0</button>
+                <button class="btn-blue" onclick="appendChar('.')">.</button>
+                <button class="btn-primary" onclick="calculate()">=</button>
+                <button class="btn-blue" onclick="appendChar('+')">+</button>
+
+                <button class="btn-blue" onclick="squareRoot()">√</button>
+                <button class="btn-blue" onclick="square()">x²</button>
+                <!-- Added a couple more for symmetry/function -->
+                <button class="btn-blue" onclick="appendChar('%')">%</button>
+                <button class="btn-blue" onclick="appendChar('**')">^</button>
+
+            </div>
+        </div>
+
+        <!-- String Operations Section -->
+        <div class="card string-ops">
+            <h2><i class="fas fa-font"></i> String Ops</h2>
+            <input type="text" id="str1" placeholder="Primary string...">
+            <input type="text" id="str2" placeholder="Secondary string (optional)">
+
+            <div class="string-grid">
+                <button class="btn-primary" onclick="strReverse()">Reverse</button>
+                <button class="btn-blue" onclick="strLength()">Length</button>
+                <button class="btn-blue" onclick="strUpper()">UPPER</button>
+                <button class="btn-blue" onclick="strLower()">lower</button>
+
+                <button class="btn-blue" onclick="strPalindrome()">Palindrome?</button>
+                <button class="btn-blue" onclick="strWordCount()">Word Count</button>
+                <button class="btn-blue" onclick="strRemoveSpaces()">No Spaces</button>
+                <button class="btn-blue" onclick="strCapitalize()">Capitalize</button>
+
+                <button class="btn-blue" onclick="strFirstChar()">First Char</button>
+                <button class="btn-blue" onclick="strLastChar()">Last Char</button>
+                <button class="btn-blue" onclick="strStatistics()">Stats</button>
+                <button class="btn-blue" onclick="strAdd()">Concat</button>
+
+                <button class="btn-blue" onclick="strAddSpace()">Concat w/ Space</button>
+                <button class="btn-orange" onclick="strClear()">Clear All</button>
+            </div>
+
+            <div class="output-area">
+                <input type="text" id="str-output" readonly placeholder="Result">
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
